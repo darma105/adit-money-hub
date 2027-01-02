@@ -1,7 +1,9 @@
-const CACHE_NAME = 'money-hub-pwa-v3';
+const CACHE_NAME = 'money-hub-pwa-v4';
 const APP_SHELL = [
   './',
   './index.html',
+  './styles.css',
+  './app.js',
   './manifest.json',
   './icon-192.png?v=3',
   './icon-512.png?v=3'
